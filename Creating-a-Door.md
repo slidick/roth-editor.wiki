@@ -10,5 +10,11 @@
 - In the *Command Editor*, add two commands
   - Set the first to *24: On Left-Click Face*, set the Face ID, toggle Mid-Face, right-click and select *Add to Entry List*
   - Set the second to *47: Open Door*
+  - Set the sound effects
+    - The *On Left-Click Face* SFX might be a doorknob sound like values 133-137
+    - The *Open Door* Opening and Closing SFX might be a door sound like 138-141
+    - The *Open Door* Closed SFX might be a door slam sound like 142-146
+  - Set the auto-close timeout if desired. 75 is about a second
 - Connect the right side of *On Left-Click Face* to the left side of *Open Door*
 - Set remaining textures
+- To stop the door from visually clipping, split the sector(s) the door swings into on both sides of the door
