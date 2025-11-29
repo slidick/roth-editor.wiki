@@ -1,0 +1,14 @@
+## Creating a Hinged Door / Window
+- Create two sectors joined by a door sized sector
+- Give the sector an ID 65535 for a door, 65534 for a window
+- Give the hinge face an ID of:
+  - 65533 for a counter-clockwise rotation
+  - 65534 for a clockwise rotation
+  - 65535 for a saloon-style rotation
+- Give the two outer faces the *Transparency* flag and give them a texture
+- Also give them a unique Face ID
+- In the *Command Editor*, add two commands
+  - Set the first to *24: On Left-Click Face*, set the Face ID, toggle Mid-Face, right-click and select *Add to Entry List*
+  - Set the second to *47: Open Door*
+- Connect the right side of *On Left-Click Face* to the left side of *Open Door*
+- Set remaining textures
